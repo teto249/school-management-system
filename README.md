@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# School Management Dashboard
 
-## Getting Started
+The frontend of a school management system, with separate dashboards for administrators, teachers, students and parents. Built with Next.js and TypeScript.
 
-First, run the development server:
+## Features
+
+- A dashboard for each role, with attendance, finance and performance charts
+- Lists for teachers, students, parents, subjects, classes, lessons, exams, assignments, results, events and announcements
+- Detail pages for teachers and students
+- Pop-up forms to create, edit and delete records ([how the forms work](FORMS_README.md))
+- Calendar and timetable views
+
+The project uses sample data from `app/lib/data.ts`. It has no backend yet.
+
+## Built with
+
+Next.js, React, TypeScript, Tailwind CSS, MUI, Recharts, React Big Calendar
+
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Then open http://localhost:3000.
